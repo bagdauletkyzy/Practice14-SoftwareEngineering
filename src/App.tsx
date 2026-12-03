@@ -151,7 +151,7 @@ function App() {
               {duration > 0 && (
                 <p className="mt-3 text-xs text-slate-500">
                   Duration: <strong className="text-slate-700">{duration} minutes</strong>
-                  {duration > MAX_BOOKING_MINUTES && <span className="text-red-600 font-medium"> — exceeds the 120-minute limit</span>}
+                  {duration > MAX_BOOKING_MINUTES && <span className="text-red-600 font-medium"> — exceeds the {MAX_BOOKING_MINUTES}-minute limit</span>}
                 </p>
               )}
             </div>

@@ -71,7 +71,7 @@ export function validateInterval(
     return {
       valid: false,
       code: 'TOO_LONG',
-      reason: `Bookings cannot exceed ${MAX_BOOKING_MINUTES} minutes. Your selected duration is ${interval.end - interval.start} minutes.`,
+      reason: `Bookings cannot exceed ${MAX_BOOKING_MINUTES} minutes. Your selected duration is ${interval.end - interval.start} minutes. Choose an end time no later than ${minutesToLabel(interval.start + MAX_BOOKING_MINUTES)}.`,
     };
   }
 

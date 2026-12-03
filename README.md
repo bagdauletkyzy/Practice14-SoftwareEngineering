@@ -1,7 +1,12 @@
+Students:
+Bagdauletkyzy Akbota 24B030991
+Razuan Togzhan 24B031966
+
+
+https://github.com/bagdauletkyzy/Practice14-SoftwareEngineering/pull/3
 # Smart Campus Room Availability Checker
 
-AI-Driven Software Engineering — Practice #14. Проверка доступности аудиторий на вымышленных данных
-(без бэкенда, логина и базы данных).
+AI-Driven Software Engineering — Practice #14. 
 
 Live demo: https://smart-campus-room-av-1naw.bolt.host
 

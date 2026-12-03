@@ -1,0 +1,15 @@
+
+> vite-react-typescript-starter@0.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 /Users/akbotabagdauletkyzy/Desktop/Practice14-SoftwareEngineering
+
+ ✓ src/utils.test.ts (10 tests) 3ms
+ ✓ src/explain.test.ts (18 tests) 7ms
+
+ Test Files  2 passed (2)
+      Tests  28 passed (28)
+   Start at  12:27:10
+   Duration  337ms (transform 61ms, setup 0ms, collect 78ms, tests 9ms, environment 0ms, prepare 73ms)
+

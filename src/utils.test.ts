@@ -65,6 +65,19 @@ describe('validateInterval', () => {
     expect(result.reason).toContain('Your selected duration is 121 minutes');
   });
 
+  it('AC2/AC6: 121-minute message tells the user how to fix it (Issue #2)', () => {
+    const result = validateInterval(
+      { start: 780, end: 901 },
+      CURRENT_TIME,
+      roomById('r5'),
+      INITIAL_BOOKINGS,
+    );
+    expect(result.valid).toBe(false);
+    expect(result.code).toBe('TOO_LONG');
+    expect(result.reason).toContain('Your selected duration is 121 minutes');
+    expect(result.reason).toContain('Choose an end time no later than 3:00 PM');
+  });
+
   it('AC2: allows a booking of exactly 120 minutes', () => {
     const result = validateInterval(
       { start: 780, end: 900 },
